@@ -1,0 +1,128 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>enhanced-form.html</title>
+</head>
+<body>
+  <header>
+    <h1>Enhanced HTML5 Form Example</h1>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#data">Data Table</a>
+      <a href="#form-section">Form</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Page Features</h2>
+      <ul>
+        <li>Semantic HTML5 structure</li>
+        <li>Accessible, labelled form fields</li>
+        <li>Use of lists, tables, and media elements</li>
+      </ul>
+    </section>
+
+    <section id="data" aria-labelledby="data-title">
+      <h2 id="data-title">Sample Data Table</h2>
+      <table border="1" cellpadding="5" summary="Sample contact data">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Alice Johnson</td>
+            <td>alice@example.com</td>
+            <td>Administrator</td>
+          </tr>
+          <tr>
+            <td>Bob Smith</td>
+            <td>bob@example.com</td>
+            <td>Editor</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="media" aria-labelledby="media-title">
+      <h2 id="media-title">Media Example</h2>
+      <figure>
+        <img src="https://via.placeholder.com/300x150" alt="Placeholder image">
+        <figcaption>An example placeholder image.</figcaption>
+      </figure>
+      <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </section>
+
+    <section id="form-section" aria-labelledby="form-title">
+      <h2 id="form-title">Registration Form</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="fullname">Full Name:</label><br>
+          <input id="fullname" name="fullname" type="text" placeholder="John Doe" required autocomplete="name">
+        </p>
+        <p>
+          <label for="email">Email Address:</label><br>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+        </p>
+        <p>
+          <label for="password">Password:</label><br>
+          <input id="password" name="password" type="password" required minlength="8" autocomplete="new-password">
+        </p>
+        <p>
+          <label for="dob">Date of Birth:</label><br>
+          <input id="dob" name="dob" type="date" required>
+        </p>
+        <p>
+          <label for="gender">Gender:</label><br>
+          <select id="gender" name="gender" required>
+            <option value="">Select...</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+        <p>
+          <label>Interests:</label><br>
+          <input type="checkbox" id="sports" name="interests" value="sports">
+          <label for="sports">Sports</label>
+          <input type="checkbox" id="music" name="interests" value="music">
+          <label for="music">Music</label>
+          <input type="checkbox" id="reading" name="interests" value="reading">
+          <label for="reading">Reading</label>
+        </p>
+        <p>
+          <label>Subscription Plan:</label><br>
+          <input type="radio" id="basic" name="plan" value="basic" required>
+          <label for="basic">Basic</label>
+          <input type="radio" id="premium" name="plan" value="premium">
+          <label for="premium">Premium</label>
+        </p>
+        <p>
+          <label for="notes">Additional Notes:</label><br>
+          <textarea id="notes" name="notes" rows="4" placeholder="Your comments..."></textarea>
+        </p>
+        <p>
+          <label for="readonly-field">Referral Code (Read-only):</label><br>
+          <input id="readonly-field" name="referral" type="text" value="ABC123" readonly>
+        </p>
+        <p>
+          <button type="submit">Register</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 Sam-Hub</small>
+  </footer>
+</body>
+</html>
